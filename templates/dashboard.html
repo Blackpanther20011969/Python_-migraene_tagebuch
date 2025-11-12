@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Migränetagebuch Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Migränetagebuch Dashboard</h1>
+    <div class="chart">{{ charts.intensity|safe }}</div>
+    <div class="chart">{{ charts.duration|safe }}</div>
+    <div class="chart">{{ charts.stress|safe }}</div>
+</body>
+</html>

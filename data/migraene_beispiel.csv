@@ -1,0 +1,11 @@
+Datum,Intensität,Dauer (h),Medikament genommen,Stresslevel,Schlafqualität,Wetter,Hormonschwankungen
+2025-09-17,5,9,Nein,10,Gut,Schwül,Ja
+2025-09-18,3,10,Ja,10,Gut,Regen,Nein
+2025-09-20,8,10,Ja,7,Schlecht,Regen,Ja
+2025-09-21,8,10,Ja,9,Mittel,Regen,Nein
+2025-09-23,7,6,Nein,2,Mittel,Regen,Nein
+2025-09-24,7,11,Ja,10,Schlecht,Sonnig,Nein
+2025-09-26,5,9,Nein,8,Gut,Schwül,Nein
+2025-09-27,9,2,Nein,6,Gut,Sonnig,Nein
+2025-09-29,8,4,Nein,7,Mittel,Sonnig,Ja
+2025-09-30,6,1,Ja,3,Mittel,Bewölkt,Nein
